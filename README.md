@@ -8,7 +8,7 @@ Puedes usar badges desde shields.io para mostrar tus tecnologías y logros.
 
 💻 **Ingeniero de Software | Desarrollador Back-End | Creador de contenido tech**
 
-Soy un ingeniero apasionado por el desarrollo de software y la divulgación tecnológica.  
+Ingeniero apasionado por el desarrollo de software y la divulgación tecnológica.  
 ---
 
 ## 🚀 Sobre mí
@@ -19,8 +19,6 @@ Soy un ingeniero apasionado por el desarrollo de software y la divulgación tecn
 📫 **Conecta conmigo:**
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-JavierTapia-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/javiertapiasoftwareengineer/)
 [![Portfolio](https://img.shields.io/badge/Portfolio%20%7C%20JavierTapiaDev-black?style=for-the-badge)](https://javiertapia.dev)
-
-
 
 ---
 
